@@ -1,0 +1,46 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "071a",
+      "title": "Dear Zindagi",
+      "genre": "Psychological",
+      "year": 2019
+    },
+    {
+      "id": "728a",
+      "title": "Crazy Stupid Love",
+      "genre": "romance",
+      "year": 2000
+    },
+    {
+      "id": "a420",
+      "title": "Zindagi Na Milegi Doobara",
+      "genre": "Emotional",
+      "year": 2014
+    },
+    {
+      "id": "d73d",
+      "title": "The Godfather",
+      "genre": "Crime",
+      "year": 1972
+    },
+    {
+      "id": "7fb0",
+      "title": "Forest Gump",
+      "genre": "Comedy/Romance",
+      "year": 1994
+    }
+  ]
+}
